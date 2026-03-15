@@ -12,44 +12,44 @@
     <body>
         <main class="level-page">
             <header class="top-bar">
-                <a class="nav-link" href="{% url 'home' %}">Trang chu</a>
+                <a class="nav-link" href="{% url 'home' %}">Trang chủ</a>
                 <p class="status">Level 1/29</p>
             </header>
 
             <section class="intro-box">
                 <p class="tag">Puzzle File 01</p>
-                <h1>Canh cua bi mat</h1>
+                <h1>Cánh cửa bí mật</h1>
                 <p>
-                    Ban tim thay mot canh cua sat voi dong chu khac tren nen gach:
-                    <strong>"TONG CUA 2, 4, 6, 8"</strong>.
-                    O khoa yeu cau mot con so duy nhat.
+                    Bạn tìm thấy một cánh cửa sắt với dòng chữ khác trên nền gạch:
+                    <strong>"2, 4, 6, 8"</strong>.
+                    Ổ khóa yêu cầu một số duy nhất.
                 </p>
-                <p class="note">Nhap dap an vao ben duoi de tiep tuc.</p>
+                <p class="note">Nhập đáp án vào bên dưới để tiếp tục.</p>
             </section>
 
             <section class="play-box">
-                <label class="input-label" for="answer">Dap an level 1</label>
+                <label class="input-label" for="answer">Đáp án level 1</label>
                 <div class="input-row">
-                    <input id="answer" class="answer-input" type="text" placeholder="Vi du: 20" autocomplete="off">
-                    <button id="check-button" class="action-button" type="button">Kiem tra</button>
+                    <input id="answer" class="answer-input" type="text" placeholder="Ví dụ: 1/10/100/1000" autocomplete="off">
+                    <button id="check-button" class="action-button" type="button">Kiểm tra</button>
                 </div>
                 <p id="result" class="result" aria-live="polite"></p>
             </section>
 
             <section class="hint-box">
-                <h2>Goi y theo cap</h2>
+                <h2>Gợi ý theo cấp</h2>
                 <div class="hint-actions">
-                    <button class="hint-button" type="button" data-hint="1">Goi y 1</button>
-                    <button class="hint-button" type="button" data-hint="2">Goi y 2</button>
-                    <button class="hint-button" type="button" data-hint="3">Goi y 3</button>
+                    <button class="hint-button" type="button" data-hint="1">Gợi ý 1</button>
+                    <button class="hint-button" type="button" data-hint="2">Gợi ý 2</button>
+                    <button class="hint-button" type="button" data-hint="3">Gợi ý 3</button>
                 </div>
-                <p id="hint-content" class="hint-content">Chua mo goi y nao.</p>
+                <p id="hint-content" class="hint-content">Chưa mở gợi ý nào.</p>
             </section>
 
             <section id="next-level" class="next-box" hidden>
-                <h2>Da mo khoa!</h2>
-                <p>Ban da qua level 1. Buoc tiep theo: tao level 2 voi manh moi hinh hoc.</p>
-                <a class="nav-link" href="{% url 'home' %}">Quay lai trang chu</a>
+                <h2>Đã mở khóa!</h2>
+                <p>Bạn đã qua level 1. Bước tiếp theo: tạo level 2 với mảnh mới hình học.</p>
+                <a class="nav-link" href="{% url 'home' %}">Quay lại trang chủ</a>
             </section>
         </main>
 

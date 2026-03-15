@@ -1,8 +1,8 @@
 const ANSWER_LEVEL_ONE = "20";
 
 const hintMap = {
-    "1": "Day so gom cac so chan lien tiep.",
-    "2": "Hay tinh tong tat ca so trong day.",
+    "1": "Dãy số để làm gì",
+    "2": "Mã đang yêu cầu mấy số",
     "3": "2 + 4 + 6 + 8 = ?"
 };
 
@@ -27,17 +27,17 @@ function validateAnswer() {
     const userAnswer = normalizeAnswer(answerInput.value);
 
     if (!userAnswer) {
-        showResult("Ban chua nhap dap an.", false);
+        showResult("Bạn chưa nhập đáp án.", false);
         return;
     }
 
     if (userAnswer === ANSWER_LEVEL_ONE) {
-        showResult("Chinh xac. Canh cua da mo.", true);
+        showResult("Chính xác. Cánh cửa đã mở.", true);
         nextLevelSection.hidden = false;
         return;
     }
 
-    showResult("Chua dung. Thu lai hoac mo goi y.", false);
+    showResult("Chưa đúng. Thử lại hoặc mở gợi ý.", false);
 }
 
 checkButton.addEventListener("click", validateAnswer);
