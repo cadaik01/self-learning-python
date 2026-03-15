@@ -1,0 +1,58 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Level 1 | Journal 29 Puzzle Lab</title>
+        <meta name="description" content="Level 1 puzzle cho web game lay cam hung Journal 29.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="{% static 'home/css/level_one.css' %}">
+    </head>
+    <body>
+        <main class="level-page">
+            <header class="top-bar">
+                <a class="nav-link" href="{% url 'home' %}">Trang chu</a>
+                <p class="status">Level 1/29</p>
+            </header>
+
+            <section class="intro-box">
+                <p class="tag">Puzzle File 01</p>
+                <h1>Canh cua bi mat</h1>
+                <p>
+                    Ban tim thay mot canh cua sat voi dong chu khac tren nen gach:
+                    <strong>"TONG CUA 2, 4, 6, 8"</strong>.
+                    O khoa yeu cau mot con so duy nhat.
+                </p>
+                <p class="note">Nhap dap an vao ben duoi de tiep tuc.</p>
+            </section>
+
+            <section class="play-box">
+                <label class="input-label" for="answer">Dap an level 1</label>
+                <div class="input-row">
+                    <input id="answer" class="answer-input" type="text" placeholder="Vi du: 20" autocomplete="off">
+                    <button id="check-button" class="action-button" type="button">Kiem tra</button>
+                </div>
+                <p id="result" class="result" aria-live="polite"></p>
+            </section>
+
+            <section class="hint-box">
+                <h2>Goi y theo cap</h2>
+                <div class="hint-actions">
+                    <button class="hint-button" type="button" data-hint="1">Goi y 1</button>
+                    <button class="hint-button" type="button" data-hint="2">Goi y 2</button>
+                    <button class="hint-button" type="button" data-hint="3">Goi y 3</button>
+                </div>
+                <p id="hint-content" class="hint-content">Chua mo goi y nao.</p>
+            </section>
+
+            <section id="next-level" class="next-box" hidden>
+                <h2>Da mo khoa!</h2>
+                <p>Ban da qua level 1. Buoc tiep theo: tao level 2 voi manh moi hinh hoc.</p>
+                <a class="nav-link" href="{% url 'home' %}">Quay lai trang chu</a>
+            </section>
+        </main>
+
+        <script src="{% static 'home/js/level_one.js' %}" defer></script>
+    </body>
+</html>

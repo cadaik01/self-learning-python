@@ -21,4 +21,5 @@ from home import views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', views.get_home, name='home'),
+    path('level-1/', views.get_level_one, name='level_one'),
 ]
