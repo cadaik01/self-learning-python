@@ -1,55 +1,55 @@
 {% load static %}
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <title>Level 1 | Journal 29 Puzzle Lab</title>
-        <meta name="description" content="Level 1 puzzle cho web game lay cam hung Journal 29.">
+        <meta name="description" content="Level 1 puzzle for the Journal 29 inspired web game.">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" href="{% static 'home/css/level_one.css' %}">
     </head>
     <body>
         <main class="level-page">
             <header class="top-bar">
-                <a class="nav-link" href="{% url 'home' %}">Trang chủ</a>
+                <a class="nav-link" href="{% url 'home' %}">Home</a>
                 <p class="status">Level 1/29</p>
             </header>
 
             <section class="intro-box">
                 <p class="tag">Puzzle File 01</p>
-                <h1>Cánh cửa bí mật</h1>
+                <h1>The Secret Door</h1>
                 <p>
-                    Bạn tìm thấy một cánh cửa sắt với dòng chữ khác trên nền gạch:
+                    You find an iron door with strange markings carved into the brickwork:
                     <strong>"2, 4, 6, 8"</strong>.
-                    Ổ khóa yêu cầu một số duy nhất.
+                    The lock requires a single number.
                 </p>
-                <p class="note">Nhập đáp án vào bên dưới để tiếp tục.</p>
+                <p class="note">Enter your answer below to continue.</p>
             </section>
 
             <section class="play-box">
-                <label class="input-label" for="answer">Đáp án level 1</label>
+                <label class="input-label" for="answer">Level 1 Answer</label>
                 <div class="input-row">
-                    <input id="answer" class="answer-input" type="text" placeholder="Ví dụ: 1/10/100/1000" autocomplete="off">
-                    <button id="check-button" class="action-button" type="button">Kiểm tra</button>
+                    <input id="answer" class="answer-input" type="text" placeholder="e.g. 1/10/100/1000" autocomplete="off">
+                    <button id="check-button" class="action-button" type="button">Check</button>
                 </div>
                 <p id="result" class="result" aria-live="polite"></p>
             </section>
 
             <section class="hint-box">
-                <h2>Gợi ý theo cấp</h2>
+                <h2>Tiered Hints</h2>
                 <div class="hint-actions">
-                    <button class="hint-button" type="button" data-hint="1">Gợi ý 1</button>
-                    <button class="hint-button" type="button" data-hint="2">Gợi ý 2</button>
-                    <button class="hint-button" type="button" data-hint="3">Gợi ý 3</button>
+                    <button class="hint-button" type="button" data-hint="1">Hint 1</button>
+                    <button class="hint-button" type="button" data-hint="2">Hint 2</button>
+                    <button class="hint-button" type="button" data-hint="3">Hint 3</button>
                 </div>
-                <p id="hint-content" class="hint-content">Chưa mở gợi ý nào.</p>
+                <p id="hint-content" class="hint-content">No hint revealed yet.</p>
             </section>
 
             <section id="next-level" class="next-box" hidden>
-                <h2>Đã mở khóa!</h2>
-                <p>Bạn đã qua level 1. Bước tiếp theo: tạo level 2 với mảnh mới hình học.</p>
-                <a class="nav-link" href="{% url 'home' %}">Quay lại trang chủ</a>
+                <h2>Unlocked!</h2>
+                <p>You cleared Level 1. Next step: create Level 2 with a new geometric fragment.</p>
+                <a class="nav-link" href="{% url 'home' %}">Back to Home</a>
             </section>
         </main>
 

@@ -1,11 +1,11 @@
 {% load static %}
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <title>Journal 29 Puzzle Lab</title>
-        <meta name="description" content="Web game giai do lay cam hung tu Journal 29.">
+        <meta name="description" content="A puzzle web game inspired by Journal 29.">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" href="{% static 'home/css/home.css' %}">
     </head>
@@ -15,65 +15,65 @@
                 <p class="label">Puzzle Journal Experience</p>
                 <h1 class="title">Journal 29 Puzzle Lab</h1>
                 <p class="subtitle">
-                    Bạn vào vai người giải mã, lần theo nhật ký bí ẩn để mở khóa từng mảnh thông tin.
-                    Mỗi đáp án đúng sẽ đưa bạn đến một mảnh ghép mới trong hành trình.
+                    You play as a codebreaker, following a mysterious journal to unlock each piece of information.
+                    Every correct answer leads you to a new fragment in the journey.
                 </p>
                 <div class="hero-actions">
-                    <a class="button primary" href="{% url 'level_one' %}">Vào level 1</a>
-                    <a class="button" href="#huong-dan">Xem hướng dẫn</a>
+                    <a class="button primary" href="{% url 'level_one' %}">Enter Level 1</a>
+                    <a class="button" href="#guide">View Guide</a>
                 </div>
             </section>
 
-            <section id="bat-dau" class="card-grid">
+            <section id="start" class="card-grid">
                 <article class="card">
-                    <h2>Mục tiêu game</h2>
+                    <h2>Game Objective</h2>
                     <p>
-                        Thu thập mảnh mới, tìm quy luật ẩn, và điền đáp án chính xác để mở khóa chương tiếp theo.
-                        Mỗi chương là một bài toán logic độc lập nhưng có liên kết với cốt truyện tổng thể.
+                        Collect new fragments, find hidden patterns, and fill in the correct answer to unlock the next chapter.
+                        Each chapter is an independent logic puzzle connected to the overall storyline.
                     </p>
                 </article>
                 <article class="card">
-                    <h2>Cách chơi nhanh</h2>
+                    <h2>Quick Start</h2>
                     <ol>
-                        <li>Đọc mảnh mới hiện tại và ghi chú điểm đáng ngờ.</li>
-                        <li>Phân tích ký hiệu, con số, chữ cái, hình khối hoặc nhắc đến vị trí.</li>
-                        <li>Nhập đáp án ngắn gọn vào ô trả lời để mở khóa mảnh tiếp theo.</li>
+                        <li>Read the current fragment and note anything suspicious.</li>
+                        <li>Analyze symbols, numbers, letters, shapes, or location references.</li>
+                        <li>Enter a concise answer in the reply box to unlock the next fragment.</li>
                     </ol>
                 </article>
                 <article class="card">
-                    <h2>Quy tắc cần nhớ</h2>
+                    <h2>Rules to Remember</h2>
                     <ul>
-                        <li>Đáp án không phân biệt chữ hoa hoặc thường.</li>
-                        <li>Ưu tiên từ khóa ngắn, rõ nghĩa thay vì câu dài.</li>
-                        <li>Nếu bị kẹt, quay lại mảnh mới cũ và đổi hướng suy nghĩ.</li>
+                        <li>Answers are not case-sensitive.</li>
+                        <li>Prefer short, clear keywords over long sentences.</li>
+                        <li>If stuck, go back to an earlier fragment and try a different approach.</li>
                     </ul>
                 </article>
             </section>
 
-            <section id="huong-dan" class="panel">
-                <h2>Thông tin cần thiết trước khi vào game</h2>
+            <section id="guide" class="panel">
+                <h2>What You Need to Know Before Playing</h2>
                 <div class="panel-grid">
                     <div>
-                        <h3>Độ khó</h3>
-                        <p>Từ cơ bản đến nâng cao. Nhỏ nhất là khả năng quan sát và liên kết dự kiến.</p>
+                        <h3>Difficulty</h3>
+                        <p>Ranges from basic to advanced. The minimum requirement is observation and pattern-linking ability.</p>
                     </div>
                     <div>
-                        <h3>Thời gian mỗi màn</h3>
-                        <p>Khoảng 5-20 phút tùy màn. Không có giới hạn bắt buộc.</p>
+                        <h3>Time Per Level</h3>
+                        <p>Around 5–20 minutes depending on the level. There is no hard time limit.</p>
                     </div>
                     <div>
-                        <h3>Công cụ nên có</h3>
-                        <p>Giấy ghi chú, bàn phím, và một chút kiên nhẫn để thử nhiều hướng giải.</p>
+                        <h3>Recommended Tools</h3>
+                        <p>Scratch paper, a keyboard, and a little patience to try multiple approaches.</p>
                     </div>
                     <div>
-                        <h3>Chế độ gợi ý</h3>
-                        <p>Nếu bị dừng quá lâu, bạn có thể bật gợi ý theo từng cấp để không mất nhịp độ.</p>
+                        <h3>Hint Mode</h3>
+                        <p>If stuck for too long, you can enable tiered hints to keep the momentum going.</p>
                     </div>
                 </div>
             </section>
 
             <footer class="footer-note">
-                <p>Version demo 0.2 | Có sẵn Level 1 và hệ thống gợi ý 3 cấp</p>
+                <p>Demo version 0.2 | Level 1 available with a 3-tier hint system</p>
             </footer>
         </main>
     </body>
