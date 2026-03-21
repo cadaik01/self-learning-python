@@ -6,8 +6,8 @@
 
 ## 👥 Team Members
 
-* TĂNG HUỲNH TUẤN TÚ – Student[ID] - Team Member
-* [YOUR FULL NAME] – Student[ID] - Team Member
+* TANG HUYNH TUAN TU – Student[ID] - Team Member
+* TRAN LE MINH ANH – Student[ID] - Team Member
 
 ## 📖 Project Overview
 
